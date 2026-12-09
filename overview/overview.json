@@ -6,11 +6,11 @@
   "accent": "#b83a2e",
   "status": "Live",
 
-  "problem": "Learning kanji alone gives you a list of readings to guess from.",
+  "problem": "I wanted to put my doomscrolling energy into learning something new.",
   "stats": [
-    { "value": "1,127", "label": "words in nine stages, all of N5" },
-    { "value": "162", "label": "kanji, always learned through words" },
-    { "value": "40", "label": "grammar patterns, each with its lesson" }
+    { "value": "1,127", "label": "everyday words, from food to train signs" },
+    { "value": "162", "label": "kanji characters to recognise" },
+    { "value": "40", "label": "grammar patterns, each a short lesson" }
   ],
 
   "features": [
