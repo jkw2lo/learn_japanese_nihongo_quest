@@ -6,11 +6,11 @@
   "accent": "#b83a2e",
   "status": "Live",
 
-  "problem": "I wanted to put my doomscrolling energy into learning something new.",
+  "problem": "To trade a little doomscrolling for a little Japanese, every day.",
   "stats": [
     { "value": "1,127", "label": "everyday words, from food to train signs" },
-    { "value": "162", "label": "kanji characters to recognise" },
-    { "value": "40", "label": "grammar patterns, each a short lesson" }
+    { "value": "15", "label": "places to use it, like cafés and stations" },
+    { "value": "16", "label": "progress metrics, from streaks to skills" }
   ],
 
   "features": [
